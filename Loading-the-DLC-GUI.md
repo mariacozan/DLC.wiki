@@ -1,0 +1,1 @@
+in the anaconda command window type in `ipython` followed by `import deeplabcut` and `deeplabcut.launch_dlc()`
